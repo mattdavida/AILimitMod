@@ -1,0 +1,37 @@
+// AI Limit - Developer Hotkey Reference
+// These are the actual hotkeys the developers use internally
+// Found in DebugShortcut class - their internal debugging system
+
+=== RELIABLE COMMANDS (Tested & Working) ===
+F3 = AddCash (show me the money) - ✅ WORKING
+F4 = WhosYourDaddySecond (advanced god mode toggle) - ✅ WORKING  
+F5 = IHaveItAll (give all items) - ✅ WORKING
+
+=== DEVELOPER INTERNAL HOTKEYS ===
+// These are what the devs actually use - we can implement these later
+F1 = "Whosyourdaddy" (basic god mode - has parameter issues)
+F2 = "ShowFightInfo" (combat debug info)
+F3 = "ShowAttackBox" (visual attack hitboxes) 
+F4 = "LockPlayerConfidence" (lock confidence system)
+F5 = "ChangePlayerState 0" (change player state)
+F6 = "LockMonsterHP" (lock enemy health)
+F9 = "OpenVibration" (toggle controller vibration)
+F10 = "CloseBehaviorTree" (disable AI)
+F11 = "EXAttackChange" (one-hit kills)
+F12 = "WhosYourDaddySecond" (advanced god mode)
+
+=== IMPLEMENTATION NOTES ===
+- Commands with MaxArgCount = 0 work reliably (no parameters)
+- Commands with parameters may need specific game states
+- WhosYourDaddySecond is the best god mode (toggles perfectly)
+- All commands use Il2CppReferenceArray<CommandArg> for parameters
+- Empty arrays work for parameterless commands
+
+=== FUTURE EXPANSION IDEAS ===
+- F6: Lock enemy HP (make enemies unkillable for testing)
+- F10: Disable AI (freeze all enemies)  
+- F11: One-hit kills (instant kill mode)
+- F2: Show combat info (damage numbers, etc.)
+- F3: Show attack boxes (visual debugging)
+
+This gives us the complete developer toolkit for AI Limit modding!

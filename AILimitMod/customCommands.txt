@@ -1,0 +1,301 @@
+// Namespace: CommandTerminal
+public static class CustomCommands // TypeDefIndex: 3056
+{
+	// Methods
+
+	// RVA: 0x5EED90 Offset: 0x5ED990 VA: 0x1805EED90
+	public static bool IsInGame() { }
+
+	[RegisterCommand(null, Help = "SpawnActor: SpawnActor [怪物ID] [行为树参数(1:默认行为树 2:关闭行为树 3:可移动行为树)] [怪物数量(默认为1)] ", MaxArgCount = 3)]
+	// RVA: 0x2780430 Offset: 0x277F030 VA: 0x182780430
+	public static void SpawnActor(CommandArg[] args) { }
+
+	[IteratorStateMachine(typeof(CustomCommands.<ControlBehaviorTreeTask>d__2))]
+	// RVA: 0x277B3C0 Offset: 0x2779FC0 VA: 0x18277B3C0
+	private static IEnumerator ControlBehaviorTreeTask(BehaviorTree behaviorTree, Monster m, bool close) { }
+
+	[RegisterCommand(null, Help = "开关震动", MaxArgCount = 0)]
+	// RVA: 0x277D790 Offset: 0x277C390 VA: 0x18277D790
+	public static void OpenVibration(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "目标怪物无法被破刃", MaxArgCount = 0)]
+	// RVA: 0x277A6D0 Offset: 0x27792D0 VA: 0x18277A6D0
+	public static void CannotBreak(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "目标怪物锁信心", MaxArgCount = 0)]
+	// RVA: 0x277CF10 Offset: 0x277BB10 VA: 0x18277CF10
+	public static void LockTargetConfidence(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "锁信心！", MaxArgCount = 0)]
+	// RVA: 0x277CE20 Offset: 0x277BA20 VA: 0x18277CE20
+	public static void LockPlayerConfidence(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "开关断腰！", MaxArgCount = 0)]
+	// RVA: 0x277A880 Offset: 0x2779480 VA: 0x18277A880
+	public static void ChangeBary(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "关行为树！", MaxArgCount = 0)]
+	// RVA: 0x277B030 Offset: 0x2779C30 VA: 0x18277B030
+	public static void CloseBehaviorTree(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "真正的无敌！", MaxArgCount = 0)]
+	// RVA: 0x27812D0 Offset: 0x277FED0 VA: 0x1827812D0
+	public static void WhosYourDaddySecond(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "永远的林克时间", MaxArgCount = 0)]
+	// RVA: 0x277CCB0 Offset: 0x277B8B0 VA: 0x18277CCB0
+	public static void LinkTimeForever(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "show me the money, do you understand?", MaxArgCount = 1)]
+	// RVA: 0x2778C00 Offset: 0x2777800 VA: 0x182778C00
+	public static void AddCash(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "根据加点类型和值升级玩家等级。例:ToPresetLevel 0 5 （升55级，加5点生命） 加点类型: 0~4依次是基础生命 力量补正 技巧补正 精神补正 吸收力", MaxArgCount = 2)]
+	// RVA: 0x2780D10 Offset: 0x277F910 VA: 0x182780D10
+	public static void ToPresetLevel(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "添加一件装备", MaxArgCount = 1)]
+	// RVA: 0x27788A0 Offset: 0x27774A0 VA: 0x1827788A0
+	public static void AddArmor(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "添加一件头盔", MaxArgCount = 1)]
+	// RVA: 0x2778CC0 Offset: 0x27778C0 VA: 0x182778CC0
+	public static void AddHeadWear(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "添加一件武器", MaxArgCount = 1)]
+	// RVA: 0x277A460 Offset: 0x2779060 VA: 0x18277A460
+	public static void AddWeapon(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "添加刻印", MaxArgCount = 1)]
+	// RVA: 0x2779550 Offset: 0x2778150 VA: 0x182779550
+	public static void AddSeal(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "添加刻印", MaxArgCount = 1)]
+	// RVA: 0x2779370 Offset: 0x2777F70 VA: 0x182779370
+	public static void AddNormalSeal(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "添加道具", MaxArgCount = 2)]
+	// RVA: 0x2778EA0 Offset: 0x2777AA0 VA: 0x182778EA0
+	public static void AddItem(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "addbuff buffId 1 (给锁定目标加Buff)/ addbuff buffId  （给玩家加指定Buff）", MaxArgCount = 2)]
+	// RVA: 0x2778A80 Offset: 0x2777680 VA: 0x182778A80
+	public static void AddBuff(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "RemoveBuff buffId 1 (给锁定目标减Buff)/ RemoveBuff buffId  （给玩家减指定Buff）", MaxArgCount = 2)]
+	// RVA: 0x277DDE0 Offset: 0x277C9E0 VA: 0x18277DDE0
+	public static void RemoveBuff(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "播放Timeline", MaxArgCount = 1)]
+	// RVA: 0x2780300 Offset: 0x277EF00 VA: 0x182780300
+	public static void ShowTimeLine(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "一击必杀", MaxArgCount = 0)]
+	// RVA: 0x277C640 Offset: 0x277B240 VA: 0x18277C640
+	public static void EXAttackChange(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "修改伤害倍率", MaxArgCount = 1)]
+	// RVA: 0x277A7C0 Offset: 0x27793C0 VA: 0x18277A7C0
+	public static void ChangeAttack(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "修改伤害倍率", MaxArgCount = 0)]
+	// RVA: 0x277DF60 Offset: 0x277CB60 VA: 0x18277DF60
+	public static void ResetAttack(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "开关死亡布娃娃", MaxArgCount = 1)]
+	// RVA: 0x277E860 Offset: 0x277D460 VA: 0x18277E860
+	public static void SetDeadRagdoll(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "设置霸体", MaxArgCount = 1)]
+	// RVA: 0x277EEF0 Offset: 0x277DAF0 VA: 0x18277EEF0
+	public static void SetSuperArmor(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "无敌 true or false", MaxArgCount = 1)]
+	// RVA: 0x2781360 Offset: 0x277FF60 VA: 0x182781360
+	public static void Whosyourdaddy(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "无限道具", MaxArgCount = 0)]
+	// RVA: 0x277CB20 Offset: 0x277B720 VA: 0x18277CB20
+	public static void InfiniteItem(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "锁怪物血量", MaxArgCount = 0)]
+	// RVA: 0x277CDE0 Offset: 0x277B9E0 VA: 0x18277CDE0
+	public static void LockMonsterHP(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "编辑Sector 0为移除 1为开启", MaxArgCount = 1)]
+	// RVA: 0x2778500 Offset: 0x2777100 VA: 0x182778500
+	public static void ActionEdit(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "编辑怪物处决对位 0为移除 1为开启", MaxArgCount = 1)]
+	// RVA: 0x59A410 Offset: 0x599010 VA: 0x18059A410
+	public static void ExecuteEdit(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "transfer player ", MaxArgCount = 1)]
+	// RVA: 0x2780DF0 Offset: 0x277F9F0 VA: 0x182780DF0
+	public static void TransferPlayer(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "Create Archive From DefaultSetting", MaxArgCount = 1)]
+	// RVA: 0x277B460 Offset: 0x277A060 VA: 0x18277B460
+	public static void CreateArchiveFromDefaultSetting(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "显示战斗信息", MaxArgCount = 1)]
+	// RVA: 0x59A410 Offset: 0x599010 VA: 0x18059A410
+	public static void ShowFightInfo(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "显示攻击框 0 不显示 1 主角 2 怪物 3 所有", MaxArgCount = 1)]
+	// RVA: 0x277F450 Offset: 0x277E050 VA: 0x18277F450
+	public static void ShowAttackBox(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "显示受击box,受击后，材质球变红色保持1秒，并显示受击方向.参数： 0 不显示 1 仅显示主角 2仅显示怪物 3显示所有", MaxArgCount = 1)]
+	// RVA: 0x277FAD0 Offset: 0x277E6D0 VA: 0x18277FAD0
+	public static void ShowGetHitBox(CommandArg[] args) { }
+
+	// RVA: 0x277F120 Offset: 0x277DD20 VA: 0x18277F120
+	private static void ShowActorGetHitBox(IActor actor, bool debug) { }
+
+	[RegisterCommand(null, Help = "显示bigboss.参数： 0 不显示 1显示目标怪物 2显示所有怪物", MaxArgCount = 1)]
+	// RVA: 0x277F770 Offset: 0x277E370 VA: 0x18277F770
+	public static void ShowBigBoss(CommandArg[] args) { }
+
+	// RVA: 0x277F500 Offset: 0x277E100 VA: 0x18277F500
+	private static void ShowBigBoss(Monster actor, bool debug) { }
+
+	[RegisterCommand(null, Help = "立即保存", MaxArgCount = 1)]
+	// RVA: 0x277E7E0 Offset: 0x277D3E0 VA: 0x18277E7E0
+	public static void Save(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "立刻切换玩家状态  0:WeakState", MaxArgCount = 1)]
+	// RVA: 0x277AE70 Offset: 0x2779A70 VA: 0x18277AE70
+	public static void ChangePlayerState(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "开启所有传送点", MaxArgCount = 0)]
+	// RVA: 0x2781030 Offset: 0x277FC30 VA: 0x182781030
+	public static void UnlockAllTransfer(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "关闭所有传送点", MaxArgCount = 0)]
+	// RVA: 0x277CD40 Offset: 0x277B940 VA: 0x18277CD40
+	public static void LockAllTransfer(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "改变信心值  MonsterID: value;", MaxArgCount = 2)]
+	// RVA: 0x277A970 Offset: 0x2779570 VA: 0x18277A970
+	public static void ChangeConfidenceState(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "修改某怪物血量值到某值", MaxArgCount = 2)]
+	// RVA: 0x277D590 Offset: 0x277C190 VA: 0x18277D590
+	public static void ModifyHp(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "在Untiy Editor hierarchy 视图中选择游戏内锁定目标的Gameobject", MaxArgCount = 1)]
+	// RVA: 0x277AD50 Offset: 0x2779950 VA: 0x18277AD50
+	public static void ChangePlayerHP(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "在Untiy Editor hierarchy 视图中选择游戏内锁定目标的Gameobject", MaxArgCount = 0)]
+	// RVA: 0x59A410 Offset: 0x599010 VA: 0x18059A410
+	public static void SelectLockTarget(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "Untiy Editor暂停", MaxArgCount = 1)]
+	// RVA: 0x59A410 Offset: 0x599010 VA: 0x18059A410
+	public static void EditorPause(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "显示怪物AI信息,参数 1 :显示当前场景激活怪物数量  参数 2 :显示当前场景激活怪物ID", MaxArgCount = 1)]
+	// RVA: 0x59A410 Offset: 0x599010 VA: 0x18059A410
+	public static void MonsterAI(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "导出需要缓存的资源（按照level.xlsx的格式），参数为最低使用次数(默认1)", MaxArgCount = 1)]
+	// RVA: 0x277E000 Offset: 0x277CC00 VA: 0x18277E000
+	public static void ResourceReference(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "锁定目标怪物执行测试动作. DoTestAction [测试动作编号] [攻击最小距离] [游走最小距离] [游走最大距离] .可选命令:DoTestAction [测试动作编号] 
+示例:DoTestAction 1 3 5 10 执行后锁定测试怪物将会在小于5范围追击到玩家3距离执行R1对应招式,5~10范围游走,大于10跑步追击到5", MaxArgCount = 4)]
+	// RVA: 0x277C060 Offset: 0x277AC60 VA: 0x18277C060
+	public static void DoTestAction(CommandArg[] args) { }
+
+	// RVA: 0x277B660 Offset: 0x277A260 VA: 0x18277B660
+	private static MonsterDefine.ControlEvent DoAction(Monster monster, CustomCommands.ActionKeyType type) { }
+
+	[RegisterCommand(null, Help = "显示InteractiveID 的状态", MaxArgCount = 1)]
+	// RVA: 0x277C810 Offset: 0x277B410 VA: 0x18277C810
+	public static void GetInteractiveState(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "修改InteractiveID 的状态", MaxArgCount = 2)]
+	// RVA: 0x277E9C0 Offset: 0x277D5C0 VA: 0x18277E9C0
+	public static void SetInteractiveState(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "添加一个魔法", MaxArgCount = 1)]
+	// RVA: 0x2779220 Offset: 0x2777E20 VA: 0x182779220
+	public static void AddMagic(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "百分百弹反", MaxArgCount = 1)]
+	// RVA: 0x277D7F0 Offset: 0x277C3F0 VA: 0x18277D7F0
+	public static void ParryHundredPercent(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "Log输出当前场景(LevelRoot)里的Actor.输出格式: ActorDefineID : LevelRootGameObject", MaxArgCount = 0)]
+	// RVA: 0x277D000 Offset: 0x277BC00 VA: 0x18277D000
+	public static void LogCurrentGameSceneActor(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "改变自身血量！！！", MaxArgCount = 2)]
+	// RVA: 0x277AB50 Offset: 0x2779750 VA: 0x18277AB50
+	public static void ChangeHP(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "显示锁定怪物的指示物 ", MaxArgCount = 1)]
+	// RVA: 0x27800E0 Offset: 0x277ECE0 VA: 0x1827800E0
+	public static void ShowMonsterIndicator(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "添加晶核", MaxArgCount = 1)]
+	// RVA: 0x27787A0 Offset: 0x27773A0 VA: 0x1827787A0
+	public static void AddAccessories(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "主角背包添加所有物品.包括武器(0),装备(1),头饰(2),项链(3),物品(4),术式(5),刻印(6),战技(7).无参数时全部进背包,指定一个参数时将该类型所有物品加入背包.例如:IHaveItAll 0(为添加所有武器)", MaxArgCount = 1)]
+	// RVA: 0x277CA90 Offset: 0x277B690 VA: 0x18277CA90
+	public static void IHaveItAll(CommandArg[] args) { }
+
+	// RVA: 0x2779730 Offset: 0x2778330 VA: 0x182779730
+	private static void AddSomethingByNum(int itemId) { }
+
+	[RegisterCommand(null, Help = "显示/隐藏renderer,不锁定就自己", MaxArgCount = 1)]
+	// RVA: 0x277FED0 Offset: 0x277EAD0 VA: 0x18277FED0
+	public static void ShowHide(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "打印输出指定怪物/玩家的ActorModel信息. PrintActorModel / PrintActorModel [怪物UniqueId]", MaxArgCount = 1)]
+	// RVA: 0x277DC40 Offset: 0x277C840 VA: 0x18277DC40
+	public static void PrintActorModel(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "手动重置当前场景", MaxArgCount = 0)]
+	// RVA: 0x277DFF0 Offset: 0x277CBF0 VA: 0x18277DFF0
+	public static void ResetCurrentScene(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "改变锁定目标后R1攻击类型.0 普通,1 处决,2 背刺", MaxArgCount = 1)]
+	// RVA: 0x277AFB0 Offset: 0x2779BB0 VA: 0x18277AFB0
+	public static void ChangeR1ActionType(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "播放当前场景布置好的Timeline", MaxArgCount = 1)]
+	// RVA: 0x277DBA0 Offset: 0x277C7A0 VA: 0x18277DBA0
+	public static void PlayTimeline(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "播放当前场景布置好的Timeline", MaxArgCount = 1)]
+	// RVA: 0x277AC70 Offset: 0x2779870 VA: 0x18277AC70
+	public static void ChangeNewGameCount(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "是否解除锁定限制(墙不挡)", MaxArgCount = 1)]
+	// RVA: 0x277F070 Offset: 0x277DC70 VA: 0x18277F070
+	public static void SetTargetLimit(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "是否解除锁定限制(墙不挡)", MaxArgCount = 0)]
+	// RVA: 0x277A640 Offset: 0x2779240 VA: 0x18277A640
+	public static void CanAlwaysBeExcute(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "修改怪物的死亡状态", MaxArgCount = 3)]
+	// RVA: 0x277DD70 Offset: 0x277C970 VA: 0x18277DD70
+	public static void ReloadMonster(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "修改怪物的死亡状态", MaxArgCount = 3)]
+	// RVA: 0x277EC10 Offset: 0x277D810 VA: 0x18277EC10
+	public static void SetMonsterDeadState(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "打开碰撞绘制界面,0关1开", MaxArgCount = 1)]
+	// RVA: 0x59A410 Offset: 0x599010 VA: 0x18059A410
+	public static void DrawCollider(CommandArg[] args) { }
+
+	[RegisterCommand(null, Help = "在主角当前位置延迟时间执行一次特效等资源的实例化.PlayEffect [guid*guid] delayTime.例如 : PlayEffect 546d1b07bdcbdd64d90a754fd0b7223c 1", MaxArgCount = 1)]
+	// RVA: 0x277D9E0 Offset: 0x277C5E0 VA: 0x18277D9E0
+	public static void PlayEffect(CommandArg[] args) { }
+}

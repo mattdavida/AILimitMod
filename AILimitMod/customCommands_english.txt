@@ -1,0 +1,80 @@
+// AI Limit Hidden Developer Commands - English Translation
+// Total: 75+ hidden cheat commands discovered!
+
+=== CORE CHEATS ===
+AddCash - "show me the money, do you understand?" - Add money/cash
+WhosYourDaddySecond - "真正的无敌!" = "True invincibility!" - God mode (advanced)
+Whosyourdaddy - "无敌 true or false" = "Invincible true or false" - God mode toggle
+InfiniteItem - "无限道具" = "Infinite items" - Unlimited consumables
+LinkTimeForever - "永远的林克时间" = "Link time forever" - Bullet time/slow motion
+
+=== EQUIPMENT & ITEMS ===
+AddArmor - "添加一件装备" = "Add a piece of equipment" - Add armor
+AddHeadWear - "添加一件头盔" = "Add a helmet" - Add headwear
+AddWeapon - "添加一件武器" = "Add a weapon" - Add weapon
+AddAccessories - "添加晶核" = "Add crystal core" - Add accessories
+AddItem - "添加道具" = "Add item" - Add item with count
+AddSeal - "添加刻印" = "Add seal/inscription" - Add seals
+AddNormalSeal - "添加刻印" = "Add seal/inscription" - Add normal seals
+AddMagic - "添加一个魔法" = "Add a magic" - Add magic/spell
+IHaveItAll - "主角背包添加所有物品" = "Add all items to protagonist's backpack" - Give all items
+
+=== COMBAT & STATS ===
+ChangeAttack - "修改伤害倍率" = "Modify damage multiplier" - Change damage
+EXAttackChange - "一击必杀" = "One-hit kill" - Instant kill attacks
+ResetAttack - "修改伤害倍率" = "Reset damage multiplier" - Reset damage
+ToPresetLevel - "根据加点类型和值升级玩家等级" = "Upgrade player level by point type and value" - Level up
+ChangeHP - "改变自身血量" = "Change own health" - Modify player HP
+ChangePlayerHP - HP modification for player
+AddBuff - "addbuff buffId" = Add buff to player/target
+RemoveBuff - "RemoveBuff buffId" = Remove buff from player/target
+SetSuperArmor - "设置霸体" = "Set super armor" - Hyper armor
+ParryHundredPercent - "百分百弹反" = "100% parry" - Perfect parry
+
+=== MONSTER/ENEMY CONTROL ===
+SpawnActor - "SpawnActor [怪物ID]" = "SpawnActor [Monster ID]" - Spawn monsters
+LockMonsterHP - "锁怪物血量" = "Lock monster HP" - Lock enemy health
+CannotBreak - "目标怪物无法被破刃" = "Target monster cannot be broken" - Unbreakable enemy
+LockTargetConfidence - "目标怪物锁信心" = "Lock target monster confidence" - Lock enemy confidence
+LockPlayerConfidence - "锁信心!" = "Lock confidence!" - Lock player confidence
+CloseBehaviorTree - "关行为树!" = "Close behavior tree!" - Disable AI
+ModifyHp - "修改某怪物血量值到某值" = "Modify monster HP to specific value"
+ChangeConfidenceState - "改变信心值" = "Change confidence value"
+SetMonsterDeadState - "修改怪物的死亡状态" = "Modify monster death state"
+ReloadMonster - "修改怪物的死亡状态" = "Reload monster"
+
+=== WORLD & TELEPORT ===
+UnlockAllTransfer - "开启所有传送点" = "Unlock all teleport points" - Unlock fast travel
+LockAllTransfer - "关闭所有传送点" = "Close all teleport points" - Lock fast travel
+TransferPlayer - "transfer player" - Teleport player
+
+=== DEBUG & TESTING ===
+ShowAttackBox - "显示攻击框" = "Show attack boxes" - Visual attack hitboxes
+ShowGetHitBox - "显示受击box" = "Show hit boxes" - Visual damage zones
+ShowBigBoss - "显示bigboss" = "Show big boss" - Boss debug info
+ShowFightInfo - "显示战斗信息" = "Show fight info" - Combat debug
+ShowMonsterIndicator - "显示锁定怪物的指示物" = "Show locked monster indicator"
+PrintActorModel - "打印输出指定怪物/玩家的ActorModel信息" = "Print ActorModel info"
+LogCurrentGameSceneActor - "Log输出当前场景里的Actor" = "Log current scene actors"
+
+=== MISC UTILITIES ===
+Save - "立即保存" = "Immediate save" - Force save game
+OpenVibration - "开关震动" = "Toggle vibration" - Controller vibration
+ChangeBary - "开关断腰!" = "Toggle waist breaking!" - Unknown mechanic
+SetDeadRagdoll - "开关死亡布娃娃" = "Toggle death ragdoll" - Ragdoll physics
+ResetCurrentScene - "手动重置当前场景" = "Manually reset current scene"
+CreateArchiveFromDefaultSetting - "Create Archive From DefaultSetting"
+ActionEdit - "编辑Sector" = "Edit Sector"
+ExecuteEdit - "编辑怪物处决对位" = "Edit monster execution positioning"
+
+=== ADVANCED DEBUG ===
+DoTestAction - "锁定目标怪物执行测试动作" = "Execute test action on locked monster"
+GetInteractiveState - "显示InteractiveID 的状态" = "Show InteractiveID state"
+SetInteractiveState - "修改InteractiveID 的状态" = "Modify InteractiveID state"
+ShowTimeLine - "播放Timeline" = "Play Timeline"
+PlayTimeline - "播放当前场景布置好的Timeline" = "Play current scene Timeline"
+PlayEffect - "在主角当前位置延迟时间执行一次特效" = "Play effect at protagonist position"
+ResourceReference - "导出需要缓存的资源" = "Export resources that need caching"
+DrawCollider - "打开碰撞绘制界面" = "Open collision drawing interface"
+
+This is REVOLUTIONARY for AI Limit modding! We now have access to the complete developer toolkit!
